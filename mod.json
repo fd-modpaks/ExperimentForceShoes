@@ -1,0 +1,16 @@
+{
+  "manifestVersion": 1,
+  "id": "local.experiment-force-shoes",
+  "name": "Experiment Force Shoes",
+  "version": "1.0.1",
+  "author": "Local",
+  "defaultLocale": "en",
+  "minimumModLoaderVersion": "1.2.0",
+  "config": [
+    {
+      "id": "ToggleShoes",
+      "type": "hotkey",
+      "default": "I"
+    }
+  ]
+}

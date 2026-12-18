@@ -1,0 +1,6 @@
+{
+  "mod.description": "Keep equipped shoes on when an experiment applies its dress rules. Starts off each session.",
+  "config.ToggleShoes.label": "Toggle experiment footwear",
+  "Shoes.On": "Force shoes on at next experiment dress update",
+  "Shoes.Off": "Normal shoes at next experiment dress update"
+}
